@@ -1,0 +1,11 @@
+Student_ID,Name,Math,Python,Database,Average,Status
+1,Ahmed,100,100,100,100.0,Pass
+2,Omar,70,65,80,71.66666666666667,Pass
+3,Sara,95,30,92,72.33333333333333,Pass
+4,Ali,60,75,68,67.66666666666667,Pass
+5,Mona,40,92,95,75.66666666666667,Pass
+6,Youssef,45,0,0,15.0,Fail
+7,Nour,78,82,88,82.66666666666667,Pass
+8,Adam,90,5,91,62.0,Pass
+9,Salma,67,73,70,70.0,Pass
+10,Mostafa,50,48,55,51.0,Pass
